@@ -2,7 +2,7 @@
 
 Ringside is an iPhone app for Taiwan's foreclosure (法拍屋) auctions. Draw an area on the map, such as a school district, the streets around your metro station or your parents' neighbourhood, and get a push notification when a court or the Administrative Enforcement Agency announces a new property auction inside it. No more checking the court websites every day, and no account needed.
 
-[Website](https://sona-orbit.github.io/ringside/) · [App Store](https://apps.apple.com/tw/app/id6836666092) · [Help](https://sona-orbit.github.io/ringside/support/) · [Privacy](https://sona-orbit.github.io/ringside/privacy/)
+[Website](https://sonaorbit.app/ringside/) · [App Store](https://apps.apple.com/tw/app/id6836666092) · [Help](https://sonaorbit.app/ringside/support/) · [Privacy](https://sonaorbit.app/ringside/privacy/)
 
 ## Features
 
@@ -17,7 +17,7 @@ Ringside is an iPhone app for Taiwan's foreclosure (法拍屋) auctions. Draw an
 
 ## About this repository
 
-- Source of the Ringside website, served by GitHub Pages at https://sona-orbit.github.io/ringside/
+- Source of the Ringside website, served by GitHub Pages at https://sonaorbit.app/ringside/
 - Home, help and privacy pages in English and Traditional Chinese.
 - Static HTML and CSS, no build step on this repository.
 - Published by Sona Orbit. To report a problem, use "Report a data or app problem" in the app's Settings. Ringside is not a government agency; the official notices always prevail.
